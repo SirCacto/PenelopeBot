@@ -29,7 +29,7 @@ def format_docs(docs):  # Cleans the text for the bot to read
 
 
 # The temperature is kept at 0.0 to make sure the model doesn't diverge from Penelope's life
-llm = ChatGroq(model="llama-3.1-8b-instant", temperature=0.0)
+llm = ChatGroq(model="openai/gpt-oss-120b", temperature=0.0)
 
 
 @st.cache_resource
